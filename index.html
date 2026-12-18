@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiwi keep it up</title>
+<meta name="claude:search" content="A street football juggling game on a landing page. Players tap a ball to keep it in the air over a red earth street at dusk, collecting football-themed power-ups like Banker, Hat-trick and Clean sheet, climbing ranks from Sunday league to Legend, and completing missions that unlock new balls. Endless arcade keepy-uppy with a Telegram button to continue a run.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--night:#0e2a4f;--deep:#0a1d38;--earth:#9c4a2a;--y:#F6F384;--glow:#ffb057;--ink:#f6f3ea;--mute:#b9c6d8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--deep);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.disp{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.tg{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;background:var(--y);color:var(--deep);font-weight:800;font-size:17px;text-decoration:none;border:0;cursor:pointer;text-align:center}
+.tg svg{width:22px;height:22px;flex:none}
+a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.pulse{animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(246,243,132,.55)}50%{box-shadow:0 0 0 14px rgba(246,243,132,0)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+header .logo{height:22px;width:auto}
+header .tg{min-height:44px;font-size:15px;padding:0 18px}
+</style>
+<div class="wrap">
+<header>
+<svg class="logo" viewBox="0 0 97 23" aria-label="Kiwi" role="img"><g fill="#F6F384"><path d="M22.7148 6.40793H26.9723L29.3094 17.9219H29.3985L32.1371 6.40793H36.1694L38.9249 17.9219H39.0122L41.3644 6.40793H45.5278L41.43 21.9218H36.9423L34.1432 10.9441H34.0558L31.2718 21.9218H26.8413L22.7148 6.40793Z"/><path d="M46.6518 3.75875C46.442 3.55791 46.2754 3.31602 46.1624 3.04802C46.0494 2.78002 45.9924 2.49161 45.9948 2.20061C45.9907 1.90962 46.047 1.62095 46.1601 1.35298C46.2732 1.08501 46.4406 .843611 46.6518 .644162C46.8627 .433595 47.1139 .26799 47.3902 .157294C47.6665 .0465979 47.9623 -.00690515 48.2597 0C48.5562 -.0073581 48.851 .0459627 49.1263 .15671C49.4016 .267458 49.6515 .433312 49.8609 .644162C50.0701 .844705 50.2359 1.08646 50.3478 1.35428C50.4597 1.6221 50.5153 1.91023 50.5111 2.20061C50.5137 2.49102 50.4574 2.77893 50.3456 3.0468C50.2338 3.31467 50.0689 3.55691 49.8609 3.75875C49.6534 3.97309 49.4042 4.14213 49.1287 4.2553C48.8531 4.36846 48.5573 4.42331 48.2597 4.4164C47.9611 4.42293 47.6644 4.36794 47.3878 4.25482C47.1113 4.1417 46.8608 3.97287 46.6518 3.75875Z"/><path d="M46.1428 6.40793C48.0228 9.11612 53.4816 12.0739 50.3666 21.9218H46.1394L50.3666 6.40793H46.1428Z"/><path d="M17.1335 3.75875C16.9236 3.55791 16.7571 3.31602 16.6441 3.04802C16.5311 2.78002 16.4741 2.49161 16.4765 2.20061C16.4724 1.90962 16.5286 1.62095 16.6417 1.35298C16.7548 1.08501 16.9223 .843613 17.1335 .644164C17.5664 .230633 18.1412 0 18.7388 0C19.3365 0 19.9113 .230633 20.3442 .644164C20.5539 .844601 20.7201 1.08626 20.8326 1.35405C20.945 1.62185 21.0013 1.91003 20.9978 2.20061C21.0004 2.49086 20.9442 2.7786 20.8327 3.04643C20.7213 3.31425 20.5568 3.55659 20.3493 3.75875C19.9206 4.1805 19.3442 4.41673 18.7439 4.41673C18.1436 4.41673 17.5672 4.1805 17.1385 3.75875H17.1335Z"/><path d="M16.6294 6.40793C18.5095 9.12286 23.9683 12.0806 20.8533 21.9319H16.6177L20.8449 6.40793H16.6294Z"/><path d="M61.4086 21.8898C60.8076 21.665 60.2579 21.3209 59.7924 20.878C59.3238 20.4231 58.9468 19.8821 58.6818 19.2844H58.5944V21.9218H54.3806V1.02863H58.5944V9.09417H58.6818C58.9532 8.49036 59.3351 7.94298 59.8075 7.48039C60.2729 7.02832 60.8251 6.67604 61.4305 6.445C62.0776 6.19867 62.7647 6.07571 63.4567 6.08245C64.7561 6.08245 65.8762 6.40341 66.817 7.04532C67.7579 7.68724 68.4821 8.60908 68.9895 9.81084C69.498 11.0137 69.7528 12.46 69.7539 14.1497V14.1649C69.7539 15.8444 69.4991 17.2879 68.9895 18.4953C68.5464 19.6157 67.7874 20.5821 66.8053 21.276C65.8622 21.9235 64.7421 22.2467 63.445 22.2456C62.7502 22.2536 62.0599 22.1329 61.4086 21.8898ZM63.8617 18.1799C64.3968 17.7754 64.805 17.2253 65.0378 16.5948C65.3278 15.8185 65.4675 14.9937 65.4494 14.1649V14.1514C65.469 13.3178 65.3263 12.4883 65.0294 11.7096C64.7942 11.0846 64.3862 10.54 63.8533 10.1397C63.322 9.77806 62.6949 9.58476 62.053 9.58476C61.4111 9.58476 60.784 9.77806 60.2527 10.1397C59.7116 10.5464 59.2924 11.0948 59.0413 11.7248C58.7321 12.4929 58.5823 13.3163 58.6011 14.1446V14.1649C58.5818 14.9969 58.7292 15.8244 59.0346 16.5982C59.2818 17.2304 59.7017 17.7798 60.246 18.1833C60.7805 18.547 61.4114 18.7414 62.0572 18.7414C62.703 18.7414 63.3339 18.547 63.8684 18.1833L63.8617 18.1799Z"/><path d="M85.994 17.1749C85.994 17.1749 85.7639 19.9303 80.8864 20.2507C80.6957 20.2642 80.5042 20.2642 80.3135 20.2507L82.417 17.1715L85.994 17.1749Z"/><path d="M86.1536 13.8596C86.1536 12.297 85.8534 10.9306 85.2531 9.76027C84.6816 8.62622 83.7944 7.68307 82.6992 7.04533C81.5954 6.40454 80.2916 6.08246 78.7795 6.08246C77.2673 6.08246 75.9602 6.40791 74.8496 7.08243C73.7334 7.74708 72.8338 8.72317 72.2605 9.8918C71.6445 11.1014 71.3364 12.5331 71.3364 14.1868V14.2003C71.3364 15.8506 71.6445 17.2789 72.2605 18.4852C72.8397 19.656 73.7534 20.627 74.8849 21.2743C76.0207 21.9252 77.3771 22.2506 78.9542 22.2506L80.3134 20.2608C76.933 20.0922 75.646 16.2812 75.5149 15.1851H86.1536V13.8596ZM75.5569 12.4988C75.6114 12.0202 75.7401 11.5531 75.9383 11.1144C76.1354 10.7008 76.4161 10.3331 76.7626 10.0345C77.1092 9.73597 77.5139 9.51318 77.951 9.38038C78.3881 9.24758 78.848 9.20767 79.3013 9.26321C79.7547 9.31874 80.1915 9.4685 80.5839 9.70293C81.1018 10.0359 81.5075 10.5178 81.7483 11.0857C81.9441 11.5345 82.0689 12.0113 82.1179 12.4988H75.5569Z"/><path d="M96.2681 21.9218L89.4349 9.5866H87.2659V6.40793H89.4349V2.60703H93.6588L93.6723 6.40119H96.4999V9.5866H95.7724C94.9886 9.58232 94.2121 9.73796 93.4901 10.0441C92.768 10.3502 92.1155 10.8004 91.5721 11.3673C89.5475 13.5123 87.2659 17.6184 90.9672 21.9218H96.2681Z"/><path d="M7.35658 10.1076L10.4749 6.4079H15.2499L9.72558 12.7146L9.41307 13.0704L12.2609 17.1833L15.5372 21.9218H10.6765L8.46715 18.7516L6.68284 16.1884L6.2628 15.578L5.90829 15.0721L5.16231 13.9929V21.9218H.936752L6.15864 1.02863H1.89107C1.89107 1.02863 -2.84693 9.14476 5.16231 12.7079L7.35658 10.1076Z"/></g></svg>
+<a class="tg" data-tg href="#" target="_blank" rel="noopener">Join us on Telegram</a>
+</header>
+</div>
+
+<style>
+.stage{position:relative;height:clamp(480px,calc(100svh - 150px),780px);background:var(--night);overflow:hidden;user-select:none;-webkit-user-select:none}
+#cv{display:block;width:100%;height:100%;touch-action:manipulation;cursor:pointer}
+.hud{position:absolute;top:12px;left:0;right:0;text-align:center;pointer-events:none;transition:opacity .3s;padding:0 56px}
+#score{font-family:"Bowlby One",Impact,sans-serif;font-size:clamp(56px,11vw,92px);line-height:1;color:var(--y);text-shadow:0 5px 0 rgba(0,0,0,.35);transition:transform .12s}
+#score.pop{transform:scale(1.18)}
+#rank{font-weight:800;font-size:15px;color:var(--ink);margin-top:2px}
+.sub{display:flex;justify-content:center;gap:8px 14px;font-weight:800;font-size:13px;color:var(--mute);margin-top:4px;flex-wrap:wrap}
+.chip{padding:2px 10px;border-radius:999px;color:var(--deep)}
+.mute{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:var(--ink);font:800 13px Figtree,sans-serif;cursor:pointer}
+.start{position:absolute;left:0;right:0;top:22%;text-align:center;padding:0 20px;pointer-events:none;transition:opacity .3s}
+.start h1{font-size:clamp(34px,6.4vw,60px);text-shadow:0 4px 0 rgba(0,0,0,.3);max-width:13ch;margin:0 auto}
+.start p{margin:12px 0 0;font-weight:700;color:var(--y);font-size:18px}
+.start.off,.hud.off{opacity:0}
+.over{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(10,29,56,.88);overflow-y:auto}
+.over.on{display:flex}
+.card{text-align:center;max-width:400px;display:grid;gap:10px;justify-items:center}
+.card .disp{font-size:clamp(64px,15vw,112px);color:var(--y);line-height:.95}
+.card .lbl{font-weight:800;color:var(--mute)}
+.card p{margin:0;font-size:17px}
+.card .small{font-size:14px;color:var(--mute)}
+#rankLine{font-weight:800;font-size:19px}
+.again{min-height:44px;padding:0 22px;border-radius:999px;background:transparent;color:var(--ink);border:2px solid rgba(255,255,255,.35);font:700 15px Figtree,sans-serif;cursor:pointer}
+.opt{display:grid;gap:10px;justify-items:center}
+</style>
+<section class="stage" id="stage">
+<canvas id="cv" tabindex="0" aria-label="Juggling game. Tap the ball, or press space, to keep it in the air."></canvas>
+<div class="hud off" id="hud"><div id="score">0</div><div id="rank">Sunday league</div><div class="sub"><span id="best">Best 0</span><span id="chips"></span></div></div>
+<button class="mute" id="mute" type="button" aria-label="Sound on">ON</button>
+<div class="start" id="start"><h1 id="startTitle">How long can you keep it up?</h1><p id="startSub">Tap the ball to start</p></div>
+<div class="over" id="over"><div class="card">
+<div class="lbl">Points</div>
+<div class="disp" id="final">0</div>
+<div id="rankLine"></div>
+<p id="nudge"></p>
+<div class="opt" id="optContinue">
+<a class="tg pulse" id="cont" data-tg href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5Z"/></svg>Continue on Telegram</a>
+<p class="small" id="contNote">Join our Telegram channel and carry on from your score. One continue per run.</p>
+<button class="again" id="restart1" type="button">Start again</button>
+</div>
+<div class="opt" id="optJoin">
+<a class="tg pulse" data-tg href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5Z"/></svg>Join the Kiwi squad on Telegram</a>
+<button class="again" id="restart2" type="button">Play again</button>
+</div>
+</div></div>
+</section>
+
+<style>
+.pw{padding:36px 0 40px}
+.pw h2,.ml h2{font-size:clamp(26px,4vw,36px);color:var(--y);margin-bottom:6px}
+.pw > .wrap > p,.ml .lead{color:var(--mute);margin:0 0 20px;max-width:60ch}
+.toks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px}
+.tok{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:start}
+.tok i{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:normal 17px "Bowlby One",Impact,sans-serif;color:var(--deep)}
+.tok b{display:block;font-size:17px}
+.tok span{color:var(--mute);font-size:15px}
+</style>
+<section class="pw"><div class="wrap">
+<h2>Power-ups</h2>
+<p>From 5 points, power-ups start floating above the street. Knock the ball into one to use it.</p>
+<div class="toks" id="tokList"></div>
+</div></section>
+
+<style>
+.ml{background:var(--earth);padding:36px 0 40px}
+.ml .lead{color:#f3dccf}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+.ml h3{margin:0 0 10px;font-size:18px}
+.missions{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.missions li{display:flex;gap:12px;align-items:center;background:rgba(0,0,0,.18);border-radius:12px;padding:10px 14px}
+.missions .st{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid #f3dccf}
+.missions li.done .st{background:var(--y);border-color:var(--y)}
+.missions li.done .tx{opacity:.7}
+.missions .tx small{display:block;color:#f3dccf;font-size:13px}
+.locker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.locker button{display:grid;justify-items:center;gap:6px;padding:12px 6px;border-radius:12px;border:2px solid transparent;background:rgba(0,0,0,.18);color:var(--ink);font:700 14px Figtree,sans-serif;cursor:pointer;min-height:44px}
+.locker button[aria-pressed=true]{border-color:var(--y)}
+.locker button:disabled{cursor:not-allowed;opacity:.5}
+.locker .bl{width:44px;height:44px;border-radius:50%;border:2px solid rgba(0,0,0,.35)}
+.locker small{font-weight:600;font-size:12px;color:#f3dccf}
+.ranks{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.ranks span{padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.2);font-weight:700;font-size:14px}
+</style>
+<section class="ml"><div class="wrap">
+<h2>Missions and balls</h2>
+<p class="lead">Your progress saves on this phone. Finish missions to unlock new balls, and climb the ranks with each run.</p>
+<div class="cols">
+<div><h3>Missions</h3><ul class="missions" id="missions"></ul></div>
+<div><h3>Your balls</h3><div class="locker" id="locker"></div></div>
+</div>
+<div class="ranks" id="ranks"></div>
+</div></section>
+
+<style>
+footer{padding:22px 0 96px;color:var(--mute);font-size:13px}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;display:none;z-index:5}
+.sticky .tg{width:100%}
+@media(max-width:820px){.sticky{display:block}}
+</style>
+<footer><div class="wrap">18+ only. This game is for fun and involves no money.</div></footer>
+<div class="sticky"><a class="tg" id="stickyTg" data-tg href="#" target="_blank" rel="noopener">Join the Kiwi squad on Telegram</a></div>
+
+<script>
+{
+// Paste your Telegram channel link here
+const TELEGRAM_URL = "https://telegram.me/+di9e_pCray1mYTk0";
+
+const $ = s => document.querySelector(s);
+document.querySelectorAll('[data-tg]').forEach(a => a.href = TELEGRAM_URL);
+
+const TOK = {
+  banker:     {n: 'Banker',        g: '+5', c: '#F6F384', d: 'A sure 5 points.'},
+  hattrick:   {n: 'Hat-trick',     g: 'x3', c: '#ff7a4d', d: 'Your next 3 touches score triple.'},
+  cleansheet: {n: 'Clean sheet',   g: 'CS', c: '#4cc9ff', d: 'Saves the ball once if it drops.'},
+  double:     {n: 'Double chance', g: '2X', c: '#c3a6ff', d: 'A bonus ball joins in. Every touch on it counts.'},
+  extratime:  {n: 'Extra time',    g: 'ET', c: '#7ee08a', d: 'Slows the game down for 5 seconds.'}
+};
+const SKINS = [
+  {id: 'classic', n: 'Classic', base: '#ffffff', patch: '#16233a'},
+  {id: 'kiwi',    n: 'Kiwi',    base: '#F6F384', patch: '#0a1d38'},
+  {id: 'street',  n: 'Street',  base: '#e0a96d', patch: '#5a2e14'},
+  {id: 'naija',   n: 'Naija',   base: '#ffffff', patch: '#0a8f3d'},
+  {id: 'night',   n: 'Night',   base: '#14305a', patch: '#F6F384'},
+  {id: 'gold',    n: 'Gold',    base: '#f5c542', patch: '#7a5a0c'}
+];
+const MISSIONS = [
+  {t: 'Score 10 points in one run',       skin: 'kiwi',   ok: () => score >= 10},
+  {t: 'Hit 3 perfect touches in a row',   skin: 'street', ok: () => run.row >= 3},
+  {t: 'Collect 3 power-ups in one run',   skin: 'naija',  ok: () => run.tokens >= 3},
+  {t: 'Get saved by a Clean sheet',       skin: 'night',  ok: () => run.saved >= 1},
+  {t: 'Reach Captain in one run',         skin: 'gold',   ok: () => score >= 35}
+];
+const RANKS = [[0, 'Sunday league'], [15, 'Street baller'], [35, 'Captain'], [60, 'Odogwu'], [100, 'Legend']];
+const SHOUTS = ['Oya!', 'Sharp!', 'Baba!', 'Odogwu!', 'Correct!', 'Ehen!', 'Don\'t stop!', 'Clean!'];
+
+const cv = $('#cv'), ctx = cv.getContext('2d');
+const bg = document.createElement('canvas'), bx = bg.getContext('2d');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+let W = 0, H = 0, DPR = 1, ground = 0, R = 28;
+let state = 'ready', score = 0, streak = 0, touches = 0, games = 0, continued = false;
+let wind = 0, windTarget = 0, windTimer = 0, token = null, tokenTimer = 1.5, shake = 0;
+let hat = 0, shield = false, slowT = 0, rankIdx = 0;
+let muted = false, ac = null, last = performance.now();
+let run = {row: 0, tokens: 0, saved: 0};
+let save = {best: 0, done: [], skin: 'classic'};
+let balls = [];
+const parts = [], texts = [], dust = [];
+
+try { Object.assign(save, JSON.parse(localStorage.getItem('kiwiKeep2') || '{}')) } catch (e) {}
+const persist = () => { try { localStorage.setItem('kiwiKeep2', JSON.stringify(save)) } catch (e) {} };
+const skin = () => SKINS.find(s => s.id === save.skin) || SKINS[0];
+const rankOf = s => { let i = 0; RANKS.forEach((r, j) => { if (s >= r[0]) i = j }); return i };
+const mainBall = () => balls[0];
+const pl = n => n + (n === 1 ? ' point' : ' points');
+
+function rng(seed) { return () => (seed = (seed * 16807) % 2147483647) / 2147483647 }
+
+function resize() {
+  const r = cv.getBoundingClientRect();
+  W = r.width; H = r.height; DPR = Math.min(2, devicePixelRatio || 1);
+  cv.width = bg.width = W * DPR; cv.height = bg.height = H * DPR;
+  ground = H * .86; R = Math.max(22, Math.min(38, W * .065));
+  drawBg();
+  if (state !== 'play') restBall();
+}
+
+function restBall() { balls = [{x: W / 2, y: ground - R, vx: 0, vy: 0, a: 0}] }
+
+function drawBg() {
+  const b = bx; b.setTransform(DPR, 0, 0, DPR, 0, 0);
+  const sky = b.createLinearGradient(0, 0, 0, ground);
+  sky.addColorStop(0, '#0a1d38'); sky.addColorStop(.55, '#1d3d6b'); sky.addColorStop(1, '#f08a4b');
+  b.fillStyle = sky; b.fillRect(0, 0, W, ground);
+  b.fillStyle = '#fdf6d8'; b.beginPath(); b.arc(W * .84, H * .2, Math.min(24, W * .05), 0, 7); b.fill();
+  const rand = rng(7);
+  b.fillStyle = 'rgba(255,255,255,.8)';
+  for (let i = 0; i < 40; i++) b.fillRect(rand() * W, rand() * H * .35, 1.5, 1.5);
+  let x = -10;
+  while (x < W) {
+    const w = 40 + rand() * 60, h = H * (.12 + rand() * .26), top = ground - h;
+    b.fillStyle = '#0b1a30'; b.fillRect(x, top, w, h);
+    for (let wy = top + 10; wy < ground - 14; wy += 16)
+      for (let wx = x + 7; wx < x + w - 10; wx += 13)
+        if (rand() < .3) { b.fillStyle = rand() < .5 ? '#ffd27a' : '#ffe9b0'; b.fillRect(wx, wy, 6, 8) }
+    x += w + 4;
+  }
+  const lx = W * .1;
+  const glow = b.createRadialGradient(lx + 20, ground - H * .42, 4, lx + 20, ground - H * .42, H * .4);
+  glow.addColorStop(0, 'rgba(255,176,87,.55)'); glow.addColorStop(1, 'rgba(255,176,87,0)');
+  b.fillStyle = glow; b.fillRect(0, 0, W, ground);
+  b.fillStyle = '#081426'; b.fillRect(lx - 3, ground - H * .42, 6, H * .42); b.fillRect(lx - 3, ground - H * .42, 26, 5);
+  b.fillStyle = '#ffd08a'; b.fillRect(lx + 14, ground - H * .42 + 4, 12, 5);
+  const dw = Math.min(190, W * .32), dh = dw * .42, dx = W * .62, dy = ground - dh - dw * .07;
+  b.fillStyle = '#F6F384'; roundRect(b, dx, dy, dw, dh, 10); b.fill();
+  b.fillStyle = '#111'; b.fillRect(dx, dy + dh * .62, dw, dh * .1); b.fillRect(dx, dy + dh * .78, dw, dh * .06);
+  b.fillStyle = '#1f3550';
+  for (let i = 0; i < 4; i++) b.fillRect(dx + 8 + i * (dw - 16) / 4, dy + 8, (dw - 16) / 4 - 6, dh * .34);
+  b.fillStyle = '#111';
+  for (const wx of [dx + dw * .2, dx + dw * .8]) { b.beginPath(); b.arc(wx, dy + dh, dw * .085, 0, 7); b.fill() }
+  b.fillStyle = '#9c4a2a'; b.fillRect(0, ground, W, H - ground);
+  b.fillStyle = '#7d3a20'; b.fillRect(0, ground, W, 4);
+  b.fillStyle = 'rgba(0,0,0,.12)';
+  for (let i = 0; i < 160; i++) b.fillRect(rand() * W, ground + 6 + rand() * (H - ground), 2, 2);
+  for (const sx of [W * .2, W * .8]) slipper(b, sx, ground + (H - ground) * .45);
+}
+
+function slipper(b, x, y) {
+  b.fillStyle = '#2b7fff'; b.beginPath(); b.ellipse(x, y, 16, 6, 0, 0, 7); b.fill();
+  b.strokeStyle = '#f2f2f2'; b.lineWidth = 3; b.beginPath(); b.arc(x - 3, y - 1, 6, Math.PI, 0); b.stroke();
+}
+
+function roundRect(c, x, y, w, h, r) {
+  c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r);
+  c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath();
+}
+
+function pent(x, y, s) {
+  ctx.beginPath();
+  for (let i = 0; i < 5; i++) { const t = i * 1.2566 - 1.5708; ctx[i ? 'lineTo' : 'moveTo'](x + Math.cos(t) * s, y + Math.sin(t) * s) }
+  ctx.closePath(); ctx.fill();
+}
+
+function drawBall(b) {
+  const sk = skin();
+  const h = Math.max(0, ground - R - b.y), k = Math.max(.25, 1 - h / (H * .7));
+  ctx.fillStyle = `rgba(0,0,0,${.35 * k})`;
+  ctx.beginPath(); ctx.ellipse(b.x, ground + 6, R * k, R * .28 * k, 0, 0, 7); ctx.fill();
+  ctx.save(); ctx.translate(b.x, b.y);
+  if (b.bonus) { ctx.strokeStyle = TOK.double.c; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(0, 0, R + 6, 0, 7); ctx.stroke() }
+  if (!b.bonus && shield) { ctx.strokeStyle = TOK.cleansheet.c; ctx.lineWidth = 4; ctx.globalAlpha = .8; ctx.beginPath(); ctx.arc(0, 0, R + 9, 0, 7); ctx.stroke(); ctx.globalAlpha = 1 }
+  ctx.rotate(b.a);
+  ctx.beginPath(); ctx.arc(0, 0, R, 0, 7); ctx.fillStyle = sk.base; ctx.fill();
+  ctx.save(); ctx.clip(); ctx.fillStyle = sk.patch;
+  pent(0, 0, R * .34);
+  for (let i = 0; i < 5; i++) { const t = i * 1.2566 - 1.5708; pent(Math.cos(t) * R * .82, Math.sin(t) * R * .82, R * .26) }
+  ctx.restore();
+  ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(0,0,0,.55)'; ctx.stroke();
+  ctx.restore();
+}
+
+function drawToken(t) {
+  const T = TOK[token.type], y = token.y + Math.sin(t / 300) * 6, cr = R * .7;
+  const fade = token.life < 2 ? (Math.sin(t / 80) + 1) / 2 * .6 + .4 : 1;
+  ctx.globalAlpha = fade;
+  ctx.fillStyle = T.c + '44'; ctx.beginPath(); ctx.arc(token.x, y, cr * 1.6, 0, 7); ctx.fill();
+  ctx.fillStyle = T.c; ctx.beginPath(); ctx.arc(token.x, y, cr, 0, 7); ctx.fill();
+  ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(0,0,0,.25)'; ctx.stroke();
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillStyle = '#0a1d38'; ctx.font = `${cr * .8}px "Bowlby One", Impact, sans-serif`;
+  ctx.fillText(T.g, token.x, y + 1);
+  ctx.font = '800 14px Figtree, sans-serif';
+  ctx.fillStyle = 'rgba(0,0,0,.5)'; ctx.fillText(T.n, token.x, y + cr + 15);
+  ctx.fillStyle = '#fff'; ctx.fillText(T.n, token.x, y + cr + 14);
+  ctx.globalAlpha = 1;
+  token.drawY = y;
+}
+
+function burst(x, y, n, cols) {
+  if (reduced) return;
+  for (let i = 0; i < n; i++) {
+    const a = Math.random() * 6.28, s = 80 + Math.random() * 260;
+    parts.push({x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 80, life: 1, c: cols[i % cols.length], r: 2 + Math.random() * 3});
+  }
+}
+
+function say(t, x, y, size = 22, c = '#fff') { texts.push({t, x, y, life: 1, size, c}) }
+
+function tone(f1, f2, dur, type = 'sine', vol = .35) {
+  if (muted) return;
+  try {
+    ac = ac || new AudioContext();
+    const o = ac.createOscillator(), g = ac.createGain(), n = ac.currentTime;
+    o.type = type; o.frequency.setValueAtTime(f1, n); o.frequency.exponentialRampToValueAtTime(f2, n + dur);
+    g.gain.setValueAtTime(vol, n); g.gain.exponentialRampToValueAtTime(.001, n + dur);
+    o.connect(g).connect(ac.destination); o.start(n); o.stop(n + dur + .02);
+  } catch (e) {}
+}
+
+function chip(text, c) { return `<span class="chip" style="background:${c}">${text}</span>` }
+
+function setHud() {
+  $('#score').textContent = score;
+  $('#rank').textContent = RANKS[rankIdx][1];
+  $('#best').textContent = 'Best ' + save.best;
+  let h = '';
+  if (streak >= 2) h += chip('Perfect x' + Math.min(streak, 5), '#ffb057');
+  if (hat > 0) h += chip('Hat-trick ' + hat + ' left', TOK.hattrick.c);
+  if (shield) h += chip('Clean sheet', TOK.cleansheet.c);
+  if (slowT > 0) h += chip('Extra time ' + Math.ceil(slowT) + 's', TOK.extratime.c);
+  if (Math.abs(wind) > W * .05) h += chip(wind > 0 ? 'Wind >>' : '<< Wind', '#e8eef7');
+  $('#chips').innerHTML = h;
+}
+
+function addPoints(p) {
+  score += p;
+  const ri = rankOf(score);
+  if (ri > rankIdx) {
+    rankIdx = ri; say('Promoted: ' + RANKS[ri][1], W / 2, H * .42, 26, '#F6F384');
+    tone(500, 900, .3, 'triangle', .2);
+  }
+  checkMissions(); setHud();
+}
+
+function checkMissions() {
+  MISSIONS.forEach((m, i) => {
+    if (save.done[i] || !m.ok()) return;
+    save.done[i] = true; persist();
+    const sk = SKINS.find(s => s.id === m.skin);
+    say('Mission done: ' + sk.n + ' ball unlocked', W / 2, H * .5, 18, '#7ee08a');
+    tone(600, 1200, .35, 'triangle', .2);
+    renderMeta();
+  });
+}
+
+function kick(px, py) {
+  if (state === 'over') return;
+  if (state === 'ready') {
+    state = 'play'; $('#start').classList.add('off'); $('#hud').classList.remove('off');
+    const m = mainBall(); px = m.x + (Math.random() - .5) * R * .2; py = m.y;
+  }
+  if (state !== 'play') return;
+  let b = null, bd = 1e9;
+  for (const o of balls) { const d = Math.hypot(px - o.x, py - o.y); if (d < bd) { bd = d; b = o } }
+  if (!b || bd > R * 2.1) { say('Missed', px, py, 16, 'rgba(255,255,255,.6)'); return }
+  const off = Math.max(-1.2, Math.min(1.2, (px - b.x) / R)), perfect = Math.abs(off) < .3;
+  b.vy = -H * (1.36 + Math.random() * .08);
+  b.vx = -off * W * .55 + (Math.random() - .5) * W * .08;
+  streak = perfect ? streak + 1 : 0;
+  run.row = Math.max(run.row, streak);
+  let pts = perfect ? Math.min(Math.max(streak, 1), 5) : 1;
+  if (hat > 0) { pts *= 3; hat-- }
+  touches++;
+  tone(perfect ? 260 : 170, 60, .14);
+  try { navigator.vibrate && navigator.vibrate(perfect ? 18 : 8) } catch (e) {}
+  burst(b.x, b.y + R * .7, perfect ? 16 : 8, perfect ? ['#F6F384', '#ffb057', '#fff'] : ['#fff', '#e8c3a8']);
+  if (perfect || pts > 1) { shake = perfect ? 6 : 3; say((perfect ? 'Perfect ' : '') + '+' + pts, b.x, b.y - R * 1.5, 20, '#F6F384') }
+  if (touches % 6 === 0 || streak === 3) say(SHOUTS[Math.floor(Math.random() * SHOUTS.length)], W / 2, H * .34, 40, '#fff');
+  addPoints(pts);
+  if (save.best > 3 && score < save.best && save.best - score <= 3) say((save.best - score) + ' to beat your best', W / 2, H * .58, 18, '#ffb057');
+  const el = $('#score'); el.classList.add('pop'); setTimeout(() => el.classList.remove('pop'), 120);
+}
+
+function spawnToken() {
+  let pool = Object.keys(TOK);
+  if (shield) pool = pool.filter(k => k !== 'cleansheet');
+  if (balls.length > 1) pool = pool.filter(k => k !== 'double');
+  if (slowT > 0) pool = pool.filter(k => k !== 'extratime');
+  token = {type: pool[Math.floor(Math.random() * pool.length)], x: R * 2.5 + Math.random() * (W - R * 5), y: H * (.22 + Math.random() * .28), life: 9};
+}
+
+function collect(b) {
+  const T = TOK[token.type], x = token.x, y = token.drawY;
+  burst(x, y, 22, [T.c, '#fff']); tone(700, 1400, .18, 'square', .12);
+  say(T.n + '!', x, y - 30, 26, T.c);
+  if (token.type === 'banker') addPoints(5);
+  if (token.type === 'hattrick') hat = 3;
+  if (token.type === 'cleansheet') shield = true;
+  if (token.type === 'extratime') slowT = 5;
+  if (token.type === 'double') balls.push({x: b.x, y: b.y, vx: b.vx > 0 ? -W * .25 : W * .25, vy: -H * 1.2, a: 0, bonus: true});
+  token = null; tokenTimer = 2 + Math.random() * 2;
+  run.tokens++; checkMissions(); setHud();
+}
+
+function end() {
+  state = 'over'; games++;
+  tone(300, 80, .45, 'triangle', .25);
+  const isBest = score > save.best;
+  if (isBest) { save.best = score; persist() }
+  setHud();
+  setTimeout(() => {
+    $('#final').textContent = score;
+    $('#rankLine').textContent = 'Rank: ' + RANKS[rankIdx][1];
+    const next = RANKS[rankIdx + 1];
+    $('#nudge').textContent = isBest && score > 0 ? 'New personal best.' + (next ? ' ' + pl(next[0] - score) + ' from ' + next[1] + '.' : '')
+      : next ? pl(next[0] - score) + ' from ' + next[1] + '. Your best is ' + save.best + '.'
+      : 'Legend status. Your best is ' + save.best + '.';
+    const canCont = !continued && score > 0;
+    $('#optContinue').style.display = canCont ? '' : 'none';
+    $('#optJoin').style.display = canCont ? 'none' : '';
+    if (canCont) $('#contNote').textContent = 'Join our Telegram channel and carry on from ' + pl(score) + '. One continue per run.';
+    $('#over').classList.add('on');
+    $('#stickyTg').classList.add('pulse');
+  }, 750);
+}
+
+function resumeRun() {
+  continued = true;
+  $('#over').classList.remove('on');
+  state = 'ready'; streak = 0; wind = windTarget = 0;
+  restBall();
+  $('#startTitle').textContent = 'Back in the game';
+  $('#startSub').textContent = 'Tap the ball to carry on from ' + score;
+  $('#start').classList.remove('off');
+  setHud();
+}
+
+function reset() {
+  $('#over').classList.remove('on');
+  state = 'ready'; score = 0; streak = 0; touches = 0; continued = false;
+  wind = windTarget = 0; token = null; tokenTimer = 1.5; hat = 0; shield = false; slowT = 0; rankIdx = 0;
+  run = {row: 0, tokens: 0, saved: 0};
+  restBall();
+  $('#startTitle').textContent = 'How long can you keep it up?';
+  $('#startSub').textContent = 'Tap the ball to start';
+  $('#start').classList.remove('off'); $('#hud').classList.add('off'); setHud();
+}
+
+function update(dt) {
+  let pdt = dt;
+  if (slowT > 0) { slowT = Math.max(0, slowT - dt); pdt = dt * .55 }
+  if (state === 'play') {
+    if (score >= 10) {
+      windTimer -= dt;
+      if (windTimer <= 0) { windTimer = 2.5 + Math.random() * 2.5; windTarget = (Math.random() - .5) * W * Math.min(.9, .4 + score * .01) }
+      wind += (windTarget - wind) * dt * 1.5;
+    }
+    if (score >= 5 && !token) { tokenTimer -= dt; if (tokenTimer <= 0) spawnToken() }
+    if (token) {
+      token.life -= dt;
+      if (token.life <= 0) { token = null; tokenTimer = 1.5 }
+      else if (token.drawY) for (const b of balls) if (Math.hypot(b.x - token.x, b.y - token.drawY) < R * 1.7) { collect(b); break }
+    }
+  }
+  if (state === 'play' || state === 'over') {
+    const g = H * 2.3 * (1 + Math.min(score, 60) * .007);
+    for (const b of balls) {
+      b.vy += g * pdt; b.vx += wind * pdt; b.vx *= .996;
+      b.x += b.vx * pdt; b.y += b.vy * pdt; b.a += b.vx * pdt / R;
+      if (b.x < R) { b.x = R; b.vx = Math.abs(b.vx) * .8 }
+      if (b.x > W - R) { b.x = W - R; b.vx = -Math.abs(b.vx) * .8 }
+      if (b.y < R) { b.y = R; b.vy = Math.abs(b.vy) * .5 }
+      if (b.y > ground - R) {
+        b.y = ground - R;
+        if (state === 'play') {
+          if (b.bonus) { b.dead = true; say('Bonus ball gone', b.x, ground - 40, 16, '#c3a6ff') }
+          else if (shield) {
+            shield = false; b.vy = -H * 1.3; b.vx *= .4; run.saved++;
+            say('Clean sheet!', b.x, ground - 60, 30, TOK.cleansheet.c); burst(b.x, ground - R, 20, [TOK.cleansheet.c, '#fff']);
+            tone(400, 900, .25, 'triangle', .25); checkMissions(); setHud();
+          } else { b.vy = -Math.abs(b.vy) * .35; end() }
+        } else { b.vy = Math.abs(b.vy) > 60 ? -Math.abs(b.vy) * .4 : 0; b.vx *= .9 }
+      }
+    }
+    balls = balls.filter(b => !b.dead);
+  }
+  if (Math.abs(wind) > W * .05 && !reduced && Math.random() < .5) dust.push({x: wind > 0 ? -5 : W + 5, y: Math.random() * ground, life: 1});
+  for (const d of dust) { d.x += wind * dt * 1.6; d.life -= dt * .5 }
+  for (const p of parts) { p.vy += 600 * dt; p.x += p.vx * dt; p.y += p.vy * dt; p.life -= dt * 1.6 }
+  for (const s of texts) { s.y -= 40 * dt; s.life -= dt * 1.1 }
+  for (const arr of [parts, texts, dust]) for (let i = arr.length - 1; i >= 0; i--) if (arr[i].life <= 0) arr.splice(i, 1);
+  shake *= .85;
+  if (state === 'play' && Math.random() < .1) setHud();
+}
+
+function draw(t) {
+  ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+  const sx = shake > .3 ? (Math.random() - .5) * shake : 0, sy = shake > .3 ? (Math.random() - .5) * shake : 0;
+  ctx.drawImage(bg, 0, 0, W, H);
+  if (slowT > 0) { ctx.fillStyle = 'rgba(126,224,138,.08)'; ctx.fillRect(0, 0, W, H) }
+  ctx.save(); ctx.translate(sx, sy);
+  ctx.fillStyle = 'rgba(255,230,190,.5)';
+  for (const d of dust) ctx.fillRect(d.x, d.y, 14, 1.5);
+  if (token) drawToken(t);
+  for (const b of balls) drawBall(b);
+  for (const p of parts) { ctx.globalAlpha = Math.max(0, p.life); ctx.fillStyle = p.c; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fill() }
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  for (const s of texts) {
+    ctx.globalAlpha = Math.max(0, Math.min(1, s.life * 1.5));
+    ctx.font = `${s.size}px "Bowlby One", Impact, sans-serif`;
+    ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillText(s.t, s.x, s.y + 3);
+    ctx.fillStyle = s.c; ctx.fillText(s.t, s.x, s.y);
+  }
+  ctx.globalAlpha = 1; ctx.restore();
+  if (state === 'ready' && !reduced) {
+    const p = (Math.sin(t / 250) + 1) / 2, m = mainBall();
+    ctx.strokeStyle = `rgba(246,243,132,${.3 + p * .5})`; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.arc(m.x, m.y, R + 8 + p * 6, 0, 7); ctx.stroke();
+  }
+}
+
+function loop(t) {
+  const dt = Math.min(.033, (t - last) / 1000); last = t;
+  update(dt); draw(t);
+  requestAnimationFrame(loop);
+}
+
+function renderMeta() {
+  $('#missions').innerHTML = MISSIONS.map((m, i) => {
+    const sk = SKINS.find(s => s.id === m.skin);
+    return `<li class="${save.done[i] ? 'done' : ''}"><span class="st"></span><span class="tx">${m.t}<small>${save.done[i] ? 'Done. ' + sk.n + ' ball unlocked' : 'Unlocks the ' + sk.n + ' ball'}</small></span></li>`;
+  }).join('');
+  $('#locker').innerHTML = SKINS.map(s => {
+    const mi = MISSIONS.findIndex(m => m.skin === s.id), open = mi < 0 || save.done[mi];
+    return `<button type="button" data-skin="${s.id}" aria-pressed="${save.skin === s.id}" ${open ? '' : 'disabled'}><span class="bl" style="background:radial-gradient(circle at 50% 50%, ${s.patch} 0 22%, ${s.base} 23%)"></span>${s.n}${open ? '' : '<small>Locked</small>'}</button>`;
+  }).join('');
+}
+
+$('#tokList').innerHTML = Object.values(TOK).map(t => `<div class="tok"><i style="background:${t.c}">${t.g}</i><div><b>${t.n}</b><span>${t.d}</span></div></div>`).join('');
+$('#ranks').innerHTML = RANKS.map(r => `<span>${r[1]}: ${r[0]}+</span>`).join('');
+
+$('#locker').addEventListener('click', e => {
+  const btn = e.target.closest('button[data-skin]');
+  if (!btn || btn.disabled) return;
+  save.skin = btn.dataset.skin; persist(); renderMeta();
+});
+cv.addEventListener('pointerdown', e => {
+  const r = cv.getBoundingClientRect();
+  kick(e.clientX - r.left, e.clientY - r.top);
+});
+cv.addEventListener('keydown', e => {
+  if (e.key === ' ' || e.key === 'Enter') {
+    e.preventDefault();
+    const m = balls.reduce((a, b) => b.y < a.y ? a : b, balls[0]);
+    kick(m.x + (Math.random() - .5) * R * .9, m.y);
+  }
+});
+$('#cont').addEventListener('click', () => setTimeout(resumeRun, 300));
+$('#restart1').addEventListener('click', () => { reset(); cv.focus() });
+$('#restart2').addEventListener('click', () => { reset(); cv.focus() });
+$('#mute').addEventListener('click', () => {
+  muted = !muted; $('#mute').textContent = muted ? 'OFF' : 'ON';
+  $('#mute').setAttribute('aria-label', muted ? 'Sound off' : 'Sound on');
+});
+const ro = new ResizeObserver(resize); ro.observe(cv);
+document.fonts && document.fonts.ready.then(() => drawBg());
+window.claude?.hot?.snapshot?.(() => save);
+
+resize(); renderMeta(); setHud();
+requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
